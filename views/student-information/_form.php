@@ -38,9 +38,7 @@ use kartik\date\DatePicker;
     ]);?>
 
 
-    
     <?= $form->field($model, 'gender')->dropDownList([ 'Male' => 'Male', 'Female' => 'Female',  ], ['prompt' => 'Select Gender']) ?>
-
     
     <?= $form->field($model, 'civil_status')->dropDownList([ 'Single' => 'Single', 'Married' => 'Married','Seperated' => 'Seperated','Widowed' => 'Widowed',  ], ['prompt' => 'Select Gender']) ?>
 
@@ -49,8 +47,6 @@ use kartik\date\DatePicker;
     <?= $form->field($model, 'religion')->textInput(['maxlength' => true]) ?>
 
     <?= $form->field($model, 'contact_number')->textInput(['maxlength' => true]) ?>
-
-    
 
     <?= $form->field($model, 'home_address')->textarea(['rows' => 6]) ?>
 
@@ -69,15 +65,7 @@ use kartik\date\DatePicker;
     <?= $form->field($model, 'emergency_contact_name')->textInput(['maxlength' => true]) ?>
 
     <?= $form->field($model, 'emergency_contact_number')->textInput(['maxlength' => true]) ?>
-
-    
-
-    <?= $form->field($model, 'choice1')->textInput(['maxlength' => true]) ?>
-
-    <?= $form->field($model, 'choice2')->textInput(['maxlength' => true]) ?>
-
-    <?= $form->field($model, 'choice3')->textInput(['maxlength' => true]) ?>
-
+   
     <?= $form->field($model, 'standing')->textInput(['maxlength' => true]) ?>
 
     <div class="form-group">

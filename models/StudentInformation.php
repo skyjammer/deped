@@ -55,7 +55,7 @@ class StudentInformation extends \yii\db\ActiveRecord
     {
         return [
             [['last_name', 'first_name', 'middle_name', 'suffix', 'date_of_birth', 'gender', 'civil_status', 'citizenship', 'religion', 'contact_number', 'email_address', 'home_address', 'barangay', 'city_municipality', 'province', 'zip_code', 'guardian_name', 'guardian_contact', 'emergency_contact_name', 'emergency_contact_number'], 'default', 'value' => null],
-            [[  'date_created', 'choice1'], 'required'],
+            [[  'date_created'], 'required'],
             [['user_id'], 'integer'],
             [['date_of_birth', 'date_created','user_id','applicant_number'], 'safe'],
             [['home_address'], 'string'],

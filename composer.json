@@ -23,7 +23,12 @@
         "kartik-v/yii2-widget-datepicker": "@dev",
         "kartik-v/yii2-editable": "dev-master",
         "hail812/yii2-adminlte3": "~1.1",
-        "kartik-v/yii2-widget-fileinput": "dev-master"
+        "kartik-v/yii2-widget-fileinput": "dev-master",
+        "2amigos/yii2-google-maps-library": "^1.0",
+        "yii2mod/yii2-google-maps-markers": "*",
+        "yiisoft/yii2-httpclient": "^2.0@dev",
+        "deka6pb/yii2-geocoder": "*",
+        "sjaakp/yii2-locator": "*"
     },
     "require-dev": {
         "yiisoft/yii2-debug": "~2.1.0",

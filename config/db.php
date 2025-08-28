@@ -2,7 +2,7 @@
 
 return [
     'class' => 'yii\db\Connection',
-    'dsn' => 'mysql:host=localhost;dbname=cmugateway',
+    'dsn' => 'mysql:host=localhost;dbname=edupulse',
     'username' => 'root',
     'password' => '',
     'charset' => 'utf8',

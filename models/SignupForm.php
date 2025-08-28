@@ -53,7 +53,7 @@ class SignupForm extends Model
         $user = new User();
 
         $user->username = $this->username;
-        $user->username = AutoNumber::generate('CMU-{Y}-?????', 5);
+       // $user->username = AutoNumber::generate('CMU-{Y}-?????', 5);
         
         $user->email = $this->email;
         $user->setPassword($this->password);

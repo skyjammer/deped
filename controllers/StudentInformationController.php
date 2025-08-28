@@ -60,7 +60,7 @@ class StudentInformationController extends Controller
         {
 
             //echo "<pre>";print_r(Yii::$app->user->identity->id);exit;
-            $model = new StudentInformation();
+           $model = new StudentInformation();
            return $this->redirect(['view', 'student_id' => Yii::$app->user->identity->id]);
            // echo "<pre>";print_r(Yii::$app->user->identity->id);exit;
            // return $this->render('view', [
@@ -120,6 +120,11 @@ class StudentInformationController extends Controller
         return $this->render('view', [
             'model' => $this->findModel($student_id),
         ]);
+    }
+
+    public function actionLocate()
+    {
+        return $this->render('locate');
     }
 
     /**
